@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-11-28T11:38:44.341Z",
- "checkedAt": "2026-11-28T11:38:44.341Z",
- "today": "2026-11-28",
+ "updatedAt": "2026-11-28T19:07:47.204Z",
+ "checkedAt": "2026-11-28T19:07:47.204Z",
+ "today": "2026-11-29",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -20,7 +20,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain"
    },
    "name": "Vishwas Refoils & Consumer",
    "exchange": "BSE SME",
@@ -32,7 +33,14 @@
    "closeDate": "2026-12-07",
    "allotmentDate": "2026-12-08",
    "listingDate": "2026-12-10",
-   "updatedAt": "2026-11-27T12:06:16.002Z"
+   "updatedAt": "2026-11-28T19:07:47.204Z",
+   "gmp": 5,
+   "gmpHistory": [
+    {
+     "t": "2026-11-28 19:07",
+     "g": 5
+    }
+   ]
   },
   {
    "id": "ipo-monomark-engineering",
@@ -101,8 +109,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 799.88,
-   "updatedAt": "2026-11-27T21:09:24.687Z",
-   "gmp": 3,
+   "updatedAt": "2026-11-28T19:07:47.204Z",
+   "gmp": 1.5,
    "priceHigh": 111,
    "lotSize": 135,
    "openDate": "2026-12-02",
@@ -117,6 +125,10 @@
     {
      "t": "2026-11-27 21:09",
      "g": 3
+    },
+    {
+     "t": "2026-11-28 19:07",
+     "g": 1.5
     }
    ]
   },
