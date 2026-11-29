@@ -1,12 +1,33 @@
 {
- "updatedAt": "2026-11-28T19:07:47.204Z",
- "checkedAt": "2026-11-28T19:07:47.204Z",
+ "updatedAt": "2026-11-29T11:49:12.231Z",
+ "checkedAt": "2026-11-29T11:49:12.231Z",
  "today": "2026-11-29",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
+  {
+   "id": "ipo-integris-medtech",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Integris Medtech",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "updatedAt": "2026-11-29T11:49:12.231Z"
+  },
   {
    "id": "ipo-vishwas-refoils-consumer",
    "source": "investorgain",
@@ -61,8 +82,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-11-27T12:06:16.002Z",
-   "gmp": 20,
+   "updatedAt": "2026-11-29T11:49:12.231Z",
+   "gmp": 18,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -84,6 +105,10 @@
     {
      "t": "2026-11-27 12:06",
      "g": 20
+    },
+    {
+     "t": "2026-11-29 11:49",
+     "g": 18
     }
    ],
    "lotSize": 225,
@@ -225,27 +250,6 @@
     }
    ],
    "updatedAt": "2026-11-28T11:38:44.341Z"
-  },
-  {
-   "id": "ipo-integris-medtech",
-   "source": "investorgain",
-   "src": {
-    "name": "investorgain",
-    "exchange": "investorgain",
-    "type": "investorgain",
-    "openDate": "investorgain",
-    "closeDate": "investorgain",
-    "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
-   },
-   "name": "Integris Medtech",
-   "exchange": "Mainboard",
-   "type": "Mainboard",
-   "openDate": "2026-11-27",
-   "closeDate": "2026-12-01",
-   "allotmentDate": "2026-12-02",
-   "listingDate": "2026-12-04",
-   "updatedAt": "2026-11-20T11:26:40.813Z"
   },
   {
    "id": "ipo-airpro-technology",
