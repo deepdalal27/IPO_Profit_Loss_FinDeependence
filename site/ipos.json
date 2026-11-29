@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-11-29T11:49:12.231Z",
- "checkedAt": "2026-11-29T11:49:12.231Z",
- "today": "2026-11-29",
+ "updatedAt": "2026-11-29T20:26:31.971Z",
+ "checkedAt": "2026-11-29T20:26:31.971Z",
+ "today": "2026-11-30",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -54,12 +54,16 @@
    "closeDate": "2026-12-07",
    "allotmentDate": "2026-12-08",
    "listingDate": "2026-12-10",
-   "updatedAt": "2026-11-28T19:07:47.204Z",
-   "gmp": 5,
+   "updatedAt": "2026-11-29T20:26:31.971Z",
+   "gmp": 3,
    "gmpHistory": [
     {
      "t": "2026-11-28 19:07",
      "g": 5
+    },
+    {
+     "t": "2026-11-29 20:26",
+     "g": 3
     }
    ]
   },
@@ -82,8 +86,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-11-29T11:49:12.231Z",
-   "gmp": 18,
+   "updatedAt": "2026-11-29T20:26:31.971Z",
+   "gmp": 19,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -109,6 +113,10 @@
     {
      "t": "2026-11-29 11:49",
      "g": 18
+    },
+    {
+     "t": "2026-11-29 20:26",
+     "g": 19
     }
    ],
    "lotSize": 225,
@@ -278,8 +286,8 @@
    "closeDate": "2026-12-01",
    "allotmentDate": "2026-12-02",
    "listingDate": "2026-12-04",
-   "updatedAt": "2026-11-27T21:09:24.687Z",
-   "gmp": 3,
+   "updatedAt": "2026-11-29T20:26:31.971Z",
+   "gmp": 1,
    "gmpHistory": [
     {
      "t": "2026-11-25 12:43",
@@ -292,6 +300,10 @@
     {
      "t": "2026-11-26 21:54",
      "g": 3
+    },
+    {
+     "t": "2026-11-29 20:26",
+     "g": 1
     }
    ],
    "subTotal": 0.8
