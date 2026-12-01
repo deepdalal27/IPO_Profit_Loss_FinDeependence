@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-01T04:12:22.693Z",
- "checkedAt": "2026-12-01T04:12:22.693Z",
- "today": "2026-12-01",
+ "updatedAt": "2026-12-01T23:07:56.615Z",
+ "checkedAt": "2026-12-01T23:07:56.615Z",
+ "today": "2026-12-02",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -17,7 +17,10 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain"
    },
    "name": "Shreyas Fabtech",
    "exchange": "NSE SME",
@@ -26,7 +29,31 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-01T04:12:22.693Z"
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "priceHigh": 70,
+   "lotSize": 2000,
+   "issueSizeCr": 40.4
+  },
+  {
+   "id": "ipo-gujarat-victory-forging",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Gujarat Victory Forging",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "openDate": "2026-12-07",
+   "closeDate": "2026-12-09",
+   "allotmentDate": "2026-12-10",
+   "listingDate": "2026-12-14",
+   "updatedAt": "2026-12-01T23:07:56.615Z"
   },
   {
    "id": "ipo-integris-medtech",
@@ -51,8 +78,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-01T04:12:22.693Z",
-   "gmp": 45,
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "gmp": 22,
    "priceHigh": 473,
    "lotSize": 31,
    "issueSizeCr": 1112.6,
@@ -64,6 +91,10 @@
     {
      "t": "2026-12-01 04:12",
      "g": 45
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 22
     }
    ]
   },
@@ -80,13 +111,14 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "lotSize": "investorgain"
    },
    "name": "Tmc Transformers (India)",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 80,
-   "priceHigh": 0,
+   "gmp": 25,
+   "priceHigh": 642,
    "issueSizeCr": 550,
    "openDate": "2026-12-04",
    "closeDate": "2026-12-08",
@@ -96,9 +128,68 @@
     {
      "t": "2026-12-01 04:12",
      "g": 80
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 25
     }
    ],
-   "updatedAt": "2026-12-01T04:12:22.693Z"
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "lotSize": 23
+  },
+  {
+   "id": "ipo-shree-balajee-tapes-packaging",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Shree Balajee Tapes & Packaging",
+   "exchange": "NSE SME",
+   "type": "SME",
+   "priceHigh": 114,
+   "lotSize": 1200,
+   "issueSizeCr": 16.54,
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "updatedAt": "2026-12-01T23:07:56.615Z"
+  },
+  {
+   "id": "ipo-travelstack-tech",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Travelstack Tech",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "priceHigh": 175,
+   "lotSize": 85,
+   "issueSizeCr": 662.65,
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "updatedAt": "2026-12-01T23:07:56.615Z"
   },
   {
    "id": "ipo-vishwas-refoils-consumer",
@@ -158,7 +249,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 166,
+   "gmp": 180,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -174,9 +265,13 @@
     {
      "t": "2026-12-01 04:12",
      "g": 166
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 180
     }
    ],
-   "updatedAt": "2026-12-01T04:12:22.693Z"
+   "updatedAt": "2026-12-01T23:07:56.615Z"
   },
   {
    "id": "ipo-monomark-engineering",
@@ -197,8 +292,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-01T04:12:22.693Z",
-   "gmp": 17.5,
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "gmp": 15,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -236,6 +331,10 @@
     {
      "t": "2026-12-01 04:12",
      "g": 17.5
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 15
     }
    ],
    "lotSize": 225,
@@ -261,8 +360,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 799.88,
-   "updatedAt": "2026-12-01T04:12:22.693Z",
-   "gmp": 2,
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "gmp": 1,
    "priceHigh": 111,
    "lotSize": 135,
    "openDate": "2026-12-02",
@@ -285,6 +384,10 @@
     {
      "t": "2026-12-01 04:12",
      "g": 2
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 1
     }
    ]
   },
@@ -302,7 +405,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "A J Packaging",
    "exchange": "NSE SME",
@@ -333,7 +437,8 @@
      "g": 26
     }
    ],
-   "updatedAt": "2026-12-01T04:12:22.693Z"
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "subTotal": 5.02
   },
   {
    "id": "ipo-matangi-rubber",
@@ -349,7 +454,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Matangi Rubber",
    "exchange": "Mainboard",
@@ -396,7 +502,8 @@
      "g": 34
     }
    ],
-   "updatedAt": "2026-12-01T04:12:22.693Z"
+   "updatedAt": "2026-12-01T23:07:56.615Z",
+   "subTotal": 9.68
   },
   {
    "id": "ipo-airpro-technology",
@@ -425,7 +532,7 @@
    "closeDate": "2026-12-01",
    "allotmentDate": "2026-12-02",
    "listingDate": "2026-12-04",
-   "updatedAt": "2026-12-01T04:12:22.693Z",
+   "updatedAt": "2026-12-01T23:07:56.615Z",
    "gmp": 3,
    "gmpHistory": [
     {
@@ -449,7 +556,7 @@
      "g": 3
     }
    ],
-   "subTotal": 1.04
+   "subTotal": 1.8
   },
   {
    "id": "ipo-foodlink-f-b-holdings",
@@ -471,7 +578,7 @@
    "name": "Foodlink F&B Holdings",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 1,
+   "gmp": 1.25,
    "priceHigh": 191,
    "openDate": "2026-11-26",
    "closeDate": "2026-11-30",
@@ -521,9 +628,13 @@
     {
      "t": "2026-11-30 13:25",
      "g": 1
+    },
+    {
+     "t": "2026-12-01 23:07",
+     "g": 1.25
     }
    ],
-   "updatedAt": "2026-12-01T04:12:22.693Z",
+   "updatedAt": "2026-12-01T23:07:56.615Z",
    "lotSize": 78,
    "issueSizeCr": 360.76,
    "subTotal": 3.1
