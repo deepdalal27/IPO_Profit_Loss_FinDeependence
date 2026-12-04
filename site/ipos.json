@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04T13:52:25.527Z",
- "checkedAt": "2026-12-04T13:52:25.527Z",
- "today": "2026-12-04",
+ "updatedAt": "2026-12-04T21:58:30.816Z",
+ "checkedAt": "2026-12-04T21:58:30.816Z",
+ "today": "2026-12-05",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -212,7 +212,7 @@
    "name": "Milestone Gears",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 13,
+   "gmp": 10,
    "priceHigh": 222,
    "lotSize": 67,
    "issueSizeCr": 975,
@@ -228,9 +228,13 @@
     {
      "t": "2026-12-04 13:52",
      "g": 13
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 10
     }
    ],
-   "updatedAt": "2026-12-04T13:52:25.527Z"
+   "updatedAt": "2026-12-04T21:58:30.816Z"
   },
   {
    "id": "ipo-shreyas-fabtech",
@@ -294,8 +298,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-04T13:52:25.527Z",
-   "gmp": 21,
+   "updatedAt": "2026-12-04T21:58:30.816Z",
+   "gmp": 16,
    "priceHigh": 152,
    "lotSize": 98,
    "issueSizeCr": 281.2,
@@ -311,6 +315,10 @@
     {
      "t": "2026-12-04 13:52",
      "g": 21
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 16
     }
    ]
   },
@@ -362,7 +370,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain"
    },
    "name": "Yogiraj Powertech",
    "exchange": "NSE SME",
@@ -374,7 +383,14 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-03T02:02:29.434Z"
+   "updatedAt": "2026-12-04T21:58:30.816Z",
+   "gmp": 4,
+   "gmpHistory": [
+    {
+     "t": "2026-12-04 21:58",
+     "g": 4
+    }
+   ]
   },
   {
    "id": "ipo-integris-medtech",
@@ -453,7 +469,7 @@
    "name": "Tmc Transformers (India)",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 29,
+   "gmp": 28,
    "priceHigh": 642,
    "issueSizeCr": 550,
    "openDate": "2026-12-04",
@@ -480,9 +496,13 @@
     {
      "t": "2026-12-04 13:52",
      "g": 29
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 28
     }
    ],
-   "updatedAt": "2026-12-04T13:52:25.527Z",
+   "updatedAt": "2026-12-04T21:58:30.816Z",
    "lotSize": 23,
    "subTotal": 0.15
   },
@@ -752,8 +772,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 799.88,
-   "updatedAt": "2026-12-04T13:52:25.527Z",
-   "gmp": 0.5,
+   "updatedAt": "2026-12-04T21:58:30.816Z",
+   "gmp": 0.2,
    "priceHigh": 111,
    "lotSize": 135,
    "openDate": "2026-12-02",
@@ -788,6 +808,10 @@
     {
      "t": "2026-12-04 04:08",
      "g": 0.5
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 0.2
     }
    ],
    "subTotal": 0.7
@@ -812,7 +836,7 @@
    "name": "A J Packaging",
    "exchange": "NSE SME",
    "type": "SME",
-   "gmp": 10,
+   "gmp": 8,
    "priceHigh": 180,
    "lotSize": 800,
    "issueSizeCr": 54,
@@ -848,9 +872,13 @@
     {
      "t": "2026-12-04 13:52",
      "g": 10
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 8
     }
    ],
-   "updatedAt": "2026-12-04T13:52:25.527Z",
+   "updatedAt": "2026-12-04T21:58:30.816Z",
    "subTotal": 28.56
   },
   {
@@ -873,7 +901,7 @@
    "name": "Matangi Rubber",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 30,
+   "gmp": 23.5,
    "priceHigh": 172,
    "lotSize": 87,
    "issueSizeCr": 125.16,
@@ -921,9 +949,13 @@
     {
      "t": "2026-12-04 04:08",
      "g": 30
+    },
+    {
+     "t": "2026-12-04 21:58",
+     "g": 23.5
     }
    ],
-   "updatedAt": "2026-12-04T04:08:22.062Z",
+   "updatedAt": "2026-12-04T21:58:30.816Z",
    "subTotal": 218.26
   },
   {
