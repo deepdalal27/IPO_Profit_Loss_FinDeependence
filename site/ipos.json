@@ -1,12 +1,33 @@
 {
- "updatedAt": "2026-12-05T11:47:57.620Z",
- "checkedAt": "2026-12-05T11:47:57.620Z",
- "today": "2026-12-05",
+ "updatedAt": "2026-12-05T20:22:36.647Z",
+ "checkedAt": "2026-12-05T20:22:36.647Z",
+ "today": "2026-12-06",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
+  {
+   "id": "ipo-social-worth-technologies",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Social Worth Technologies",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "openDate": "2026-12-10",
+   "closeDate": "2026-12-14",
+   "allotmentDate": "2026-12-15",
+   "listingDate": "2026-12-17",
+   "updatedAt": "2026-12-05T20:22:36.647Z"
+  },
   {
    "id": "ipo-incred-holdings",
    "source": "investorgain",
@@ -497,7 +518,7 @@
    "name": "Tmc Transformers (India)",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 31.5,
+   "gmp": 32,
    "priceHigh": 642,
    "issueSizeCr": 550,
    "openDate": "2026-12-04",
@@ -532,9 +553,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 31.5
+    },
+    {
+     "t": "2026-12-05 20:22",
+     "g": 32
     }
    ],
-   "updatedAt": "2026-12-05T11:47:57.620Z",
+   "updatedAt": "2026-12-05T20:22:36.647Z",
    "lotSize": 23,
    "subTotal": 0.15
   },
@@ -669,7 +694,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 226,
+   "gmp": 228,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -705,9 +730,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 226
+    },
+    {
+     "t": "2026-12-05 20:22",
+     "g": 228
     }
    ],
-   "updatedAt": "2026-12-05T11:47:57.620Z",
+   "updatedAt": "2026-12-05T20:22:36.647Z",
    "subTotal": 2.35
   },
   {
@@ -812,8 +841,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 799.88,
-   "updatedAt": "2026-12-05T11:47:57.620Z",
-   "gmp": 0.9,
+   "updatedAt": "2026-12-05T20:22:36.647Z",
+   "gmp": 1,
    "priceHigh": 111,
    "lotSize": 135,
    "openDate": "2026-12-02",
@@ -856,6 +885,10 @@
     {
      "t": "2026-12-05 11:47",
      "g": 0.9
+    },
+    {
+     "t": "2026-12-05 20:22",
+     "g": 1
     }
    ],
    "subTotal": 0.7
@@ -880,7 +913,7 @@
    "name": "A J Packaging",
    "exchange": "NSE SME",
    "type": "SME",
-   "gmp": 7,
+   "gmp": 8,
    "priceHigh": 180,
    "lotSize": 800,
    "issueSizeCr": 54,
@@ -924,9 +957,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 7
+    },
+    {
+     "t": "2026-12-05 20:22",
+     "g": 8
     }
    ],
-   "updatedAt": "2026-12-05T11:47:57.620Z",
+   "updatedAt": "2026-12-05T20:22:36.647Z",
    "subTotal": 28.56
   },
   {
