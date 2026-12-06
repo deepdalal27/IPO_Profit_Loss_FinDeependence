@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-06T11:45:04.164Z",
- "checkedAt": "2026-12-06T11:45:04.164Z",
- "today": "2026-12-06",
+ "updatedAt": "2026-12-06T20:24:21.177Z",
+ "checkedAt": "2026-12-06T20:24:21.177Z",
+ "today": "2026-12-07",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -1029,7 +1029,7 @@
    "name": "Matangi Rubber",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 16,
+   "gmp": 12,
    "priceHigh": 172,
    "lotSize": 87,
    "issueSizeCr": 125.16,
@@ -1089,9 +1089,13 @@
     {
      "t": "2026-12-06 11:45",
      "g": 16
+    },
+    {
+     "t": "2026-12-06 20:24",
+     "g": 12
     }
    ],
-   "updatedAt": "2026-12-06T11:45:04.164Z",
+   "updatedAt": "2026-12-06T20:24:21.177Z",
    "subTotal": 218.26
   },
   {
