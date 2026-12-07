@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T20:24:21.177Z",
- "checkedAt": "2026-12-06T20:24:21.177Z",
+ "updatedAt": "2026-12-07T13:08:13.111Z",
+ "checkedAt": "2026-12-07T13:08:13.111Z",
  "today": "2026-12-07",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
@@ -8,7 +8,7 @@
  ],
  "ipos": [
   {
-   "id": "ipo-social-worth-technologies",
+   "id": "ipo-atomberg-technologies",
    "source": "investorgain",
    "src": {
     "name": "investorgain",
@@ -19,6 +19,66 @@
     "allotmentDate": "investorgain",
     "listingDate": "investorgain"
    },
+   "name": "Atomberg Technologies",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "openDate": "2026-12-11",
+   "closeDate": "2026-12-15",
+   "allotmentDate": "2026-12-16",
+   "listingDate": "2026-12-18",
+   "updatedAt": "2026-12-07T13:08:13.111Z"
+  },
+  {
+   "id": "ipo-oyo",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "OYO",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "gmp": 0.8,
+   "priceHigh": 13,
+   "lotSize": 1153,
+   "issueSizeCr": 3350,
+   "openDate": "2026-12-11",
+   "closeDate": "2026-12-15",
+   "allotmentDate": "2026-12-16",
+   "listingDate": "2026-12-18",
+   "gmpHistory": [
+    {
+     "t": "2026-12-07 13:08",
+     "g": 0.8
+    }
+   ],
+   "updatedAt": "2026-12-07T13:08:13.111Z"
+  },
+  {
+   "id": "ipo-social-worth-technologies",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain"
+   },
    "name": "Social Worth Technologies",
    "exchange": "Mainboard",
    "type": "Mainboard",
@@ -26,7 +86,17 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-05T20:22:36.647Z"
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 9.5,
+   "priceHigh": 179,
+   "lotSize": 83,
+   "issueSizeCr": 1418.81,
+   "gmpHistory": [
+    {
+     "t": "2026-12-07 13:08",
+     "g": 9.5
+    }
+   ]
   },
   {
    "id": "ipo-lalbaba-engineering",
@@ -39,7 +109,10 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain"
    },
    "name": "Lalbaba Engineering",
    "exchange": "Mainboard",
@@ -49,7 +122,16 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-06T11:45:04.164Z"
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 25,
+   "priceHigh": 422,
+   "lotSize": 35,
+   "gmpHistory": [
+    {
+     "t": "2026-12-07 13:08",
+     "g": 25
+    }
+   ]
   },
   {
    "id": "ipo-incred-holdings",
@@ -206,7 +288,7 @@
    "name": "Mehta Hitech",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 29,
+   "gmp": 28.5,
    "priceHigh": 240,
    "openDate": "2026-12-08",
    "closeDate": "2026-12-10",
@@ -228,9 +310,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 29
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 28.5
     }
    ],
-   "updatedAt": "2026-12-05T11:47:57.620Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "lotSize": 60,
    "issueSizeCr": 153.5
   },
@@ -280,7 +366,7 @@
    "name": "Milestone Gears",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 4,
+   "gmp": 5,
    "priceHigh": 222,
    "lotSize": 67,
    "issueSizeCr": 975,
@@ -304,9 +390,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 4
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 5
     }
    ],
-   "updatedAt": "2026-12-05T11:47:57.620Z"
+   "updatedAt": "2026-12-07T13:08:13.111Z"
   },
   {
    "id": "ipo-shreyas-fabtech",
@@ -322,7 +412,8 @@
     "priceHigh": "investorgain",
     "lotSize": "investorgain",
     "issueSizeCr": "investorgain",
-    "gmp": "investorgain"
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Shreyas Fabtech",
    "exchange": "NSE SME",
@@ -331,11 +422,11 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-04T13:52:25.527Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "priceHigh": 70,
    "lotSize": 2000,
    "issueSizeCr": 40.4,
-   "gmp": 2,
+   "gmp": 3,
    "gmpHistory": [
     {
      "t": "2026-12-03 02:02",
@@ -344,8 +435,13 @@
     {
      "t": "2026-12-04 13:52",
      "g": 2
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 3
     }
-   ]
+   ],
+   "subTotal": 2.16
   },
   {
    "id": "ipo-gujarat-victory-forging",
@@ -361,7 +457,8 @@
     "gmp": "investorgain",
     "priceHigh": "investorgain",
     "lotSize": "investorgain",
-    "issueSizeCr": "investorgain"
+    "issueSizeCr": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Gujarat Victory Forging",
    "exchange": "Mainboard",
@@ -370,8 +467,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-05T11:47:57.620Z",
-   "gmp": 17,
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 13,
    "priceHigh": 152,
    "lotSize": 98,
    "issueSizeCr": 281.2,
@@ -395,8 +492,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 17
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 13
     }
-   ]
+   ],
+   "subTotal": 0.68
   },
   {
    "id": "ipo-cloud-interiors",
@@ -412,7 +514,8 @@
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
-    "gmp": "investorgain"
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Cloud Interiors",
    "exchange": "BSE SME",
@@ -424,14 +527,15 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-04T04:08:22.062Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "gmp": 3,
    "gmpHistory": [
     {
      "t": "2026-12-04 04:08",
      "g": 3
     }
-   ]
+   ],
+   "subTotal": 1.65
   },
   {
    "id": "ipo-yogiraj-powertech",
@@ -447,7 +551,8 @@
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
-    "gmp": "investorgain"
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Yogiraj Powertech",
    "exchange": "NSE SME",
@@ -459,7 +564,7 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-06T11:45:04.164Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "gmp": 8,
    "gmpHistory": [
     {
@@ -470,7 +575,8 @@
      "t": "2026-12-06 11:45",
      "g": 8
     }
-   ]
+   ],
+   "subTotal": 0.05
   },
   {
    "id": "ipo-integris-medtech",
@@ -496,8 +602,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-05T11:47:57.620Z",
-   "gmp": 14,
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 10,
    "priceHigh": 473,
    "lotSize": 31,
    "issueSizeCr": 1112.6,
@@ -529,9 +635,13 @@
     {
      "t": "2026-12-05 11:47",
      "g": 14
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 10
     }
    ],
-   "subTotal": 0.08
+   "subTotal": 0.23
   },
   {
    "id": "ipo-tmc-transformers",
@@ -553,7 +663,7 @@
    "name": "Tmc Transformers (India)",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 32,
+   "gmp": 30,
    "priceHigh": 642,
    "issueSizeCr": 549.79,
    "openDate": "2026-12-04",
@@ -592,11 +702,15 @@
     {
      "t": "2026-12-05 20:22",
      "g": 32
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 30
     }
    ],
-   "updatedAt": "2026-12-06T11:45:04.164Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "lotSize": 23,
-   "subTotal": 0.15
+   "subTotal": 0.55
   },
   {
    "id": "ipo-shree-balajee-tapes-packaging",
@@ -624,8 +738,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-04T13:52:25.527Z",
-   "subTotal": 0.25
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "subTotal": 0.38
   },
   {
    "id": "ipo-travelstack-tech",
@@ -654,7 +768,7 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-04T13:52:25.527Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "gmp": 2.5,
    "gmpHistory": [
     {
@@ -666,7 +780,7 @@
      "g": 2.5
     }
    ],
-   "subTotal": 0.15
+   "subTotal": 0.26
   },
   {
    "id": "ipo-vishwas-refoils-consumer",
@@ -695,8 +809,8 @@
    "closeDate": "2026-12-07",
    "allotmentDate": "2026-12-08",
    "listingDate": "2026-12-10",
-   "updatedAt": "2026-12-04T13:52:25.527Z",
-   "gmp": 3,
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 1,
    "gmpHistory": [
     {
      "t": "2026-11-28 19:07",
@@ -705,9 +819,13 @@
     {
      "t": "2026-11-29 20:26",
      "g": 3
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 1
     }
    ],
-   "subTotal": 3.6
+   "subTotal": 9.53
   },
   {
    "id": "ipo-encube-ethicals",
@@ -729,7 +847,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 220,
+   "gmp": 234,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -773,10 +891,14 @@
     {
      "t": "2026-12-06 11:45",
      "g": 220
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 234
     }
    ],
-   "updatedAt": "2026-12-06T11:45:04.164Z",
-   "subTotal": 2.35
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "subTotal": 85.95
   },
   {
    "id": "ipo-monomark-engineering",
@@ -798,8 +920,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-05T11:47:57.620Z",
-   "gmp": 18,
+   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "gmp": 17,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -853,6 +975,10 @@
     {
      "t": "2026-12-05 11:47",
      "g": 18
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 17
     }
    ],
    "lotSize": 225,
@@ -879,8 +1005,8 @@
    "name": "Swara Baby Products",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "issueSizeCr": 799.88,
-   "updatedAt": "2026-12-05T20:22:36.647Z",
+   "issueSizeCr": 631.69,
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "gmp": 1,
    "priceHigh": 111,
    "lotSize": 135,
@@ -952,7 +1078,7 @@
    "name": "A J Packaging",
    "exchange": "NSE SME",
    "type": "SME",
-   "gmp": 10,
+   "gmp": 9,
    "priceHigh": 180,
    "lotSize": 800,
    "issueSizeCr": 54,
@@ -1004,9 +1130,13 @@
     {
      "t": "2026-12-06 11:45",
      "g": 10
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 9
     }
    ],
-   "updatedAt": "2026-12-06T11:45:04.164Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "subTotal": 28.56
   },
   {
@@ -1029,7 +1159,7 @@
    "name": "Matangi Rubber",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 12,
+   "gmp": 13,
    "priceHigh": 172,
    "lotSize": 87,
    "issueSizeCr": 125.16,
@@ -1093,9 +1223,13 @@
     {
      "t": "2026-12-06 20:24",
      "g": 12
+    },
+    {
+     "t": "2026-12-07 13:08",
+     "g": 13
     }
    ],
-   "updatedAt": "2026-12-06T20:24:21.177Z",
+   "updatedAt": "2026-12-07T13:08:13.111Z",
    "subTotal": 218.26
   },
   {
