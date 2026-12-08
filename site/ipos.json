@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-07T13:08:13.111Z",
- "checkedAt": "2026-12-07T13:08:13.111Z",
- "today": "2026-12-07",
+ "updatedAt": "2026-12-08T02:57:12.206Z",
+ "checkedAt": "2026-12-08T02:57:12.206Z",
+ "today": "2026-12-08",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -47,7 +47,7 @@
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.8,
+   "gmp": 0.65,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -59,9 +59,13 @@
     {
      "t": "2026-12-07 13:08",
      "g": 0.8
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 0.65
     }
    ],
-   "updatedAt": "2026-12-07T13:08:13.111Z"
+   "updatedAt": "2026-12-08T02:57:12.206Z"
   },
   {
    "id": "ipo-social-worth-technologies",
@@ -86,8 +90,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 9.5,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 8,
    "priceHigh": 179,
    "lotSize": 83,
    "issueSizeCr": 1418.81,
@@ -95,6 +99,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 9.5
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 8
     }
    ]
   },
@@ -122,14 +130,18 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 25,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 29,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
     {
      "t": "2026-12-07 13:08",
      "g": 25
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 29
     }
    ]
   },
@@ -467,8 +479,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 13,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 8,
    "priceHigh": 152,
    "lotSize": 98,
    "issueSizeCr": 281.2,
@@ -496,6 +508,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 13
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 8
     }
    ],
    "subTotal": 0.68
@@ -564,8 +580,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 8,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 15,
    "gmpHistory": [
     {
      "t": "2026-12-04 21:58",
@@ -574,6 +590,10 @@
     {
      "t": "2026-12-06 11:45",
      "g": 8
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 15
     }
    ],
    "subTotal": 0.05
@@ -602,8 +622,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 10,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 7,
    "priceHigh": 473,
    "lotSize": 31,
    "issueSizeCr": 1112.6,
@@ -639,6 +659,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 10
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 7
     }
    ],
    "subTotal": 0.23
@@ -663,7 +687,7 @@
    "name": "Tmc Transformers (India)",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 30,
+   "gmp": 14,
    "priceHigh": 642,
    "issueSizeCr": 549.79,
    "openDate": "2026-12-04",
@@ -706,9 +730,13 @@
     {
      "t": "2026-12-07 13:08",
      "g": 30
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 14
     }
    ],
-   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "updatedAt": "2026-12-08T02:57:12.206Z",
    "lotSize": 23,
    "subTotal": 0.55
   },
@@ -738,8 +766,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "subTotal": 0.38
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "subTotal": 0.39
   },
   {
    "id": "ipo-travelstack-tech",
@@ -809,7 +837,7 @@
    "closeDate": "2026-12-07",
    "allotmentDate": "2026-12-08",
    "listingDate": "2026-12-10",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "updatedAt": "2026-12-08T02:57:12.206Z",
    "gmp": 1,
    "gmpHistory": [
     {
@@ -825,7 +853,7 @@
      "g": 1
     }
    ],
-   "subTotal": 9.53
+   "subTotal": 9.65
   },
   {
    "id": "ipo-encube-ethicals",
@@ -847,7 +875,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 234,
+   "gmp": 239,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -895,10 +923,14 @@
     {
      "t": "2026-12-07 13:08",
      "g": 234
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 239
     }
    ],
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "subTotal": 85.95
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "subTotal": 85.96
   },
   {
    "id": "ipo-monomark-engineering",
@@ -920,8 +952,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-07T13:08:13.111Z",
-   "gmp": 17,
+   "updatedAt": "2026-12-08T02:57:12.206Z",
+   "gmp": 10,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -979,6 +1011,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 17
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 10
     }
    ],
    "lotSize": 225,
@@ -1078,7 +1114,7 @@
    "name": "A J Packaging",
    "exchange": "NSE SME",
    "type": "SME",
-   "gmp": 9,
+   "gmp": 13,
    "priceHigh": 180,
    "lotSize": 800,
    "issueSizeCr": 54,
@@ -1134,9 +1170,13 @@
     {
      "t": "2026-12-07 13:08",
      "g": 9
+    },
+    {
+     "t": "2026-12-08 02:57",
+     "g": 13
     }
    ],
-   "updatedAt": "2026-12-07T13:08:13.111Z",
+   "updatedAt": "2026-12-08T02:57:12.206Z",
    "subTotal": 28.56
   },
   {
