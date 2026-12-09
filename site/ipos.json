@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08T14:14:53.032Z",
- "checkedAt": "2026-12-08T14:14:53.032Z",
- "today": "2026-12-08",
+ "updatedAt": "2026-12-09T00:57:24.212Z",
+ "checkedAt": "2026-12-09T00:57:24.212Z",
+ "today": "2026-12-09",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -30,8 +30,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 24,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 25.5,
    "priceHigh": 127,
    "lotSize": 118,
    "issueSizeCr": 1329.57,
@@ -39,6 +39,10 @@
     {
      "t": "2026-12-08 14:14",
      "g": 24
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 25.5
     }
    ]
   },
@@ -61,7 +65,7 @@
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.4,
+   "gmp": 0.3,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -81,9 +85,13 @@
     {
      "t": "2026-12-08 14:14",
      "g": 0.4
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 0.3
     }
    ],
-   "updatedAt": "2026-12-08T14:14:53.032Z"
+   "updatedAt": "2026-12-09T00:57:24.212Z"
   },
   {
    "id": "ipo-govindah-nutrition",
@@ -179,8 +187,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 42,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 50.5,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -195,6 +203,10 @@
     {
      "t": "2026-12-08 14:14",
      "g": 42
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 50.5
     }
    ]
   },
@@ -217,12 +229,12 @@
    "name": "InCred Holdings",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-06T11:45:04.164Z",
+   "updatedAt": "2026-12-09T00:57:24.212Z",
    "openDate": "2026-12-09",
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "gmp": 2.5,
+   "gmp": 2,
    "priceHigh": 130,
    "lotSize": 115,
    "issueSizeCr": 1494.05,
@@ -238,6 +250,10 @@
     {
      "t": "2026-12-06 11:45",
      "g": 2.5
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 2
     }
    ]
   },
@@ -354,7 +370,7 @@
    "name": "Mehta Hitech",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 25,
+   "gmp": 23,
    "priceHigh": 240,
    "openDate": "2026-12-08",
    "closeDate": "2026-12-10",
@@ -384,9 +400,13 @@
     {
      "t": "2026-12-08 14:14",
      "g": 25
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 23
     }
    ],
-   "updatedAt": "2026-12-08T14:14:53.032Z",
+   "updatedAt": "2026-12-09T00:57:24.212Z",
    "lotSize": 60,
    "issueSizeCr": 153.5,
    "subTotal": 1.31
@@ -610,12 +630,16 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 3,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 5,
    "gmpHistory": [
     {
      "t": "2026-12-04 04:08",
      "g": 3
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 5
     }
    ],
    "subTotal": 2.42
@@ -647,8 +671,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 15,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 14,
    "gmpHistory": [
     {
      "t": "2026-12-04 21:58",
@@ -661,6 +685,10 @@
     {
      "t": "2026-12-08 02:57",
      "g": 15
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 14
     }
    ],
    "subTotal": 0.41
@@ -950,7 +978,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 225,
+   "gmp": 233,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -1006,9 +1034,13 @@
     {
      "t": "2026-12-08 14:14",
      "g": 225
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 233
     }
    ],
-   "updatedAt": "2026-12-08T14:14:53.032Z",
+   "updatedAt": "2026-12-09T00:57:24.212Z",
    "subTotal": 85.96
   },
   {
@@ -1031,8 +1063,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 11.5,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 12,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -1098,6 +1130,10 @@
     {
      "t": "2026-12-08 14:14",
      "g": 11.5
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 12
     }
    ],
    "lotSize": 225,
@@ -1125,8 +1161,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 631.69,
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 0.85,
+   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "gmp": 1.3,
    "priceHigh": 111,
    "lotSize": 135,
    "openDate": "2026-12-02",
@@ -1177,6 +1213,10 @@
     {
      "t": "2026-12-08 14:14",
      "g": 0.85
+    },
+    {
+     "t": "2026-12-09 00:57",
+     "g": 1.3
     }
    ],
    "subTotal": 0.7
