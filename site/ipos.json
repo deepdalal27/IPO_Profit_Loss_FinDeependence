@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T00:57:24.212Z",
- "checkedAt": "2026-12-09T00:57:24.212Z",
+ "updatedAt": "2026-12-09T16:27:43.306Z",
+ "checkedAt": "2026-12-09T16:27:43.306Z",
  "today": "2026-12-09",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
@@ -30,8 +30,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
-   "gmp": 25.5,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 29,
    "priceHigh": 127,
    "lotSize": 118,
    "issueSizeCr": 1329.57,
@@ -43,6 +43,10 @@
     {
      "t": "2026-12-09 00:57",
      "g": 25.5
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 29
     }
    ]
   },
@@ -65,7 +69,7 @@
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.3,
+   "gmp": 0.35,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -89,9 +93,13 @@
     {
      "t": "2026-12-09 00:57",
      "g": 0.3
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 0.35
     }
    ],
-   "updatedAt": "2026-12-09T00:57:24.212Z"
+   "updatedAt": "2026-12-09T16:27:43.306Z"
   },
   {
    "id": "ipo-govindah-nutrition",
@@ -187,8 +195,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
-   "gmp": 50.5,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 75,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -207,6 +215,10 @@
     {
      "t": "2026-12-09 00:57",
      "g": 50.5
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 75
     }
    ]
   },
@@ -224,12 +236,13 @@
     "gmp": "investorgain",
     "priceHigh": "investorgain",
     "lotSize": "investorgain",
-    "issueSizeCr": "investorgain"
+    "issueSizeCr": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "InCred Holdings",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "updatedAt": "2026-12-09T16:27:43.306Z",
    "openDate": "2026-12-09",
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
@@ -255,7 +268,8 @@
      "t": "2026-12-09 00:57",
      "g": 2
     }
-   ]
+   ],
+   "subTotal": 0.36
   },
   {
    "id": "ipo-aditya-creative-ornaments",
@@ -270,7 +284,9 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Aditya Creative Ornaments",
    "exchange": "NSE SME",
@@ -282,7 +298,15 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-04T04:08:22.062Z"
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 2,
+   "subTotal": 0.49,
+   "gmpHistory": [
+    {
+     "t": "2026-12-09 16:27",
+     "g": 2
+    }
+   ]
   },
   {
    "id": "ipo-veritas-finance",
@@ -298,7 +322,8 @@
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
-    "gmp": "investorgain"
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Veritas Finance",
    "exchange": "Mainboard",
@@ -310,8 +335,8 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-06T11:45:04.164Z",
-   "gmp": 5,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 3,
    "gmpHistory": [
     {
      "t": "2026-12-05 11:47",
@@ -320,8 +345,13 @@
     {
      "t": "2026-12-06 11:45",
      "g": 5
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 3
     }
-   ]
+   ],
+   "subTotal": 0.05
   },
   {
    "id": "ipo-sobo-films-holdings",
@@ -336,7 +366,9 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Sobo Films Holdings",
    "exchange": "BSE SME",
@@ -348,7 +380,15 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-04T13:52:25.527Z"
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 7,
+   "subTotal": 0,
+   "gmpHistory": [
+    {
+     "t": "2026-12-09 16:27",
+     "g": 7
+    }
+   ]
   },
   {
    "id": "ipo-mehta-hitech",
@@ -370,7 +410,7 @@
    "name": "Mehta Hitech",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 23,
+   "gmp": 24,
    "priceHigh": 240,
    "openDate": "2026-12-08",
    "closeDate": "2026-12-10",
@@ -404,12 +444,16 @@
     {
      "t": "2026-12-09 00:57",
      "g": 23
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 24
     }
    ],
-   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "updatedAt": "2026-12-09T16:27:43.306Z",
    "lotSize": 60,
-   "issueSizeCr": 153.5,
-   "subTotal": 1.31
+   "issueSizeCr": 153.24,
+   "subTotal": 5.81
   },
   {
    "id": "ipo-mother-agri-food",
@@ -437,8 +481,8 @@
    "closeDate": "2026-12-10",
    "allotmentDate": "2026-12-11",
    "listingDate": "2026-12-15",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "subTotal": 0.09
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "subTotal": 0.63
   },
   {
    "id": "ipo-milestone-gears",
@@ -490,8 +534,8 @@
      "g": 5
     }
    ],
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "subTotal": 0.17
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "subTotal": 0.21
   },
   {
    "id": "ipo-shreyas-fabtech",
@@ -517,7 +561,7 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
+   "updatedAt": "2026-12-09T16:27:43.306Z",
    "priceHigh": 70,
    "lotSize": 2000,
    "issueSizeCr": 40.4,
@@ -536,7 +580,7 @@
      "g": 3
     }
    ],
-   "subTotal": 2.4
+   "subTotal": 7.69
   },
   {
    "id": "ipo-gujarat-victory-forging",
@@ -562,8 +606,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 5.5,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 0.5,
    "priceHigh": 152,
    "lotSize": 98,
    "issueSizeCr": 281.2,
@@ -599,9 +643,13 @@
     {
      "t": "2026-12-08 14:14",
      "g": 5.5
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 0.5
     }
    ],
-   "subTotal": 1.25
+   "subTotal": 2.98
   },
   {
    "id": "ipo-cloud-interiors",
@@ -630,7 +678,7 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "updatedAt": "2026-12-09T16:27:43.306Z",
    "gmp": 5,
    "gmpHistory": [
     {
@@ -642,7 +690,7 @@
      "g": 5
     }
    ],
-   "subTotal": 2.42
+   "subTotal": 21.14
   },
   {
    "id": "ipo-yogiraj-powertech",
@@ -671,8 +719,8 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
-   "gmp": 14,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 1,
    "gmpHistory": [
     {
      "t": "2026-12-04 21:58",
@@ -689,9 +737,13 @@
     {
      "t": "2026-12-09 00:57",
      "g": 14
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 1
     }
    ],
-   "subTotal": 0.41
+   "subTotal": 1.75
   },
   {
    "id": "ipo-integris-medtech",
@@ -717,8 +769,8 @@
    "closeDate": "2026-12-08",
    "allotmentDate": "2026-12-09",
    "listingDate": "2026-12-11",
-   "updatedAt": "2026-12-08T14:14:53.032Z",
-   "gmp": 4,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 3.5,
    "priceHigh": 473,
    "lotSize": 31,
    "issueSizeCr": 1112.6,
@@ -762,6 +814,10 @@
     {
      "t": "2026-12-08 14:14",
      "g": 4
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 3.5
     }
    ],
    "subTotal": 1.97
@@ -940,8 +996,8 @@
    "closeDate": "2026-12-07",
    "allotmentDate": "2026-12-08",
    "listingDate": "2026-12-10",
-   "updatedAt": "2026-12-08T02:57:12.206Z",
-   "gmp": 1,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 2.5,
    "gmpHistory": [
     {
      "t": "2026-11-28 19:07",
@@ -954,6 +1010,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 1
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 2.5
     }
    ],
    "subTotal": 9.65
@@ -978,7 +1038,7 @@
    "name": "Encube Ethicals",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 233,
+   "gmp": 222,
    "priceHigh": 657,
    "lotSize": 22,
    "issueSizeCr": 2830.79,
@@ -1038,9 +1098,13 @@
     {
      "t": "2026-12-09 00:57",
      "g": 233
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 222
     }
    ],
-   "updatedAt": "2026-12-09T00:57:24.212Z",
+   "updatedAt": "2026-12-09T16:27:43.306Z",
    "subTotal": 85.96
   },
   {
@@ -1063,8 +1127,8 @@
    "name": "Monomark Engineering",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-09T00:57:24.212Z",
-   "gmp": 12,
+   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "gmp": 12.75,
    "priceHigh": 65,
    "openDate": "2026-12-02",
    "closeDate": "2026-12-04",
@@ -1134,6 +1198,10 @@
     {
      "t": "2026-12-09 00:57",
      "g": 12
+    },
+    {
+     "t": "2026-12-09 16:27",
+     "g": 12.75
     }
    ],
    "lotSize": 225,
