@@ -1,12 +1,155 @@
 {
- "updatedAt": "2026-12-10T23:31:05.121Z",
- "checkedAt": "2026-12-10T23:31:05.121Z",
- "today": "2026-12-11",
+ "updatedAt": "2026-12-11T19:22:52.649Z",
+ "checkedAt": "2026-12-11T19:22:52.649Z",
+ "today": "2026-12-12",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
+  {
+   "id": "ipo-anjali-labtech",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Anjali Labtech",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "issueSizeCr": 1225,
+   "openDate": "2026-12-18",
+   "closeDate": "2026-12-22",
+   "allotmentDate": "2026-12-23",
+   "listingDate": "2026-12-28",
+   "updatedAt": "2026-12-11T19:22:52.649Z"
+  },
+  {
+   "id": "ipo-ndr-invit-trust-invit",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "NDR InvIT Trust InvIT",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "issueSizeCr": 750,
+   "openDate": "2026-12-18",
+   "closeDate": "2026-12-22",
+   "allotmentDate": "2026-12-23",
+   "listingDate": "2026-12-28",
+   "updatedAt": "2026-12-11T19:22:52.649Z"
+  },
+  {
+   "id": "ipo-appl-containers",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Appl Containers",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "priceHigh": 819,
+   "lotSize": 18,
+   "issueSizeCr": 306.72,
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "updatedAt": "2026-12-11T19:22:52.649Z"
+  },
+  {
+   "id": "ipo-svatantra-microfin",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "issueSizeCr": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Svatantra Microfin",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "issueSizeCr": 2116.21,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 6,
+   "priceHigh": 110,
+   "lotSize": 136,
+   "openDate": "2026-12-16",
+   "closeDate": "2026-12-18",
+   "allotmentDate": "2026-12-21",
+   "listingDate": "2026-12-23",
+   "gmpHistory": [
+    {
+     "t": "2026-12-11 19:22",
+     "g": 6
+    }
+   ]
+  },
+  {
+   "id": "ipo-sillverton-industries",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Sillverton Industries",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "gmp": 10,
+   "priceHigh": 72,
+   "lotSize": 208,
+   "issueSizeCr": 425,
+   "openDate": "2026-12-16",
+   "closeDate": "2026-12-18",
+   "allotmentDate": "2026-12-21",
+   "listingDate": "2026-12-23",
+   "gmpHistory": [
+    {
+     "t": "2026-12-11 19:22",
+     "g": 10
+    }
+   ],
+   "updatedAt": "2026-12-11T19:22:52.649Z"
+  },
   {
    "id": "ipo-alps-digital-devices",
    "source": "investorgain",
@@ -89,6 +232,33 @@
    "updatedAt": "2026-12-10T06:25:58.662Z"
   },
   {
+   "id": "ipo-paptech-corp",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Paptech Corp",
+   "exchange": "BSE SME",
+   "type": "SME",
+   "priceHigh": 100,
+   "lotSize": 1200,
+   "issueSizeCr": 39.96,
+   "openDate": "2026-12-15",
+   "closeDate": "2026-12-17",
+   "allotmentDate": "2026-12-18",
+   "listingDate": "2026-12-22",
+   "updatedAt": "2026-12-11T19:22:52.649Z"
+  },
+  {
    "id": "ipo-atomberg-technologies",
    "source": "investorgain",
    "src": {
@@ -102,7 +272,8 @@
     "gmp": "investorgain",
     "priceHigh": "investorgain",
     "lotSize": "investorgain",
-    "issueSizeCr": "investorgain"
+    "issueSizeCr": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Atomberg Technologies",
    "exchange": "Mainboard",
@@ -111,8 +282,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 40,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 50,
    "priceHigh": 127,
    "lotSize": 118,
    "issueSizeCr": 1329.57,
@@ -136,8 +307,13 @@
     {
      "t": "2026-12-10 23:31",
      "g": 40
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 50
     }
-   ]
+   ],
+   "subTotal": 2.42
   },
   {
    "id": "ipo-oyo",
@@ -153,12 +329,13 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.6,
+   "gmp": 0.45,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -194,9 +371,14 @@
     {
      "t": "2026-12-10 23:31",
      "g": 0.6
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 0.45
     }
    ],
-   "updatedAt": "2026-12-10T23:31:05.121Z"
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "subTotal": 0.44
   },
   {
    "id": "ipo-govindah-nutrition",
@@ -212,7 +394,8 @@
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
-    "gmp": "investorgain"
+    "gmp": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Govindah Nutrition",
    "exchange": "BSE SME",
@@ -224,14 +407,19 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 10,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 20,
    "gmpHistory": [
     {
      "t": "2026-12-10 23:31",
      "g": 10
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 20
     }
-   ]
+   ],
+   "subTotal": 0.3
   },
   {
    "id": "ipo-social-worth-technologies",
@@ -257,8 +445,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 2,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 4,
    "priceHigh": 179,
    "lotSize": 83,
    "issueSizeCr": 1418.39,
@@ -282,9 +470,13 @@
     {
      "t": "2026-12-10 23:31",
      "g": 2
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 4
     }
    ],
-   "subTotal": 0.32
+   "subTotal": 0.39
   },
   {
    "id": "ipo-lalbaba-engineering",
@@ -311,8 +503,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 83,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 80,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -343,9 +535,13 @@
     {
      "t": "2026-12-10 23:31",
      "g": 83
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 80
     }
    ],
-   "subTotal": 0.41
+   "subTotal": 1.59
   },
   {
    "id": "ipo-incred-holdings",
@@ -367,12 +563,12 @@
    "name": "InCred Holdings",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
+   "updatedAt": "2026-12-11T19:22:52.649Z",
    "openDate": "2026-12-09",
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "gmp": 1.25,
+   "gmp": 0.85,
    "priceHigh": 130,
    "lotSize": 115,
    "issueSizeCr": 1494.05,
@@ -396,9 +592,13 @@
     {
      "t": "2026-12-10 23:31",
      "g": 1.25
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 0.85
     }
    ],
-   "subTotal": 0.71
+   "subTotal": 4.5
   },
   {
    "id": "ipo-aditya-creative-ornaments",
@@ -427,13 +627,17 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 2,
-   "subTotal": 0.7,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 0.5,
+   "subTotal": 1.43,
    "gmpHistory": [
     {
      "t": "2026-12-09 16:27",
      "g": 2
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 0.5
     }
    ]
   },
@@ -464,7 +668,7 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
+   "updatedAt": "2026-12-11T19:22:52.649Z",
    "gmp": 3,
    "gmpHistory": [
     {
@@ -480,7 +684,7 @@
      "g": 3
     }
    ],
-   "subTotal": 0.32
+   "subTotal": 1.1
   },
   {
    "id": "ipo-sobo-films-holdings",
@@ -509,9 +713,9 @@
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "updatedAt": "2026-12-10T23:31:05.121Z",
-   "gmp": 11,
-   "subTotal": 0.24,
+   "updatedAt": "2026-12-11T19:22:52.649Z",
+   "gmp": 1,
+   "subTotal": 1.44,
    "gmpHistory": [
     {
      "t": "2026-12-09 16:27",
@@ -524,6 +728,10 @@
     {
      "t": "2026-12-10 23:31",
      "g": 11
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 1
     }
    ]
   },
@@ -547,7 +755,7 @@
    "name": "Mehta Hitech",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 21,
+   "gmp": 24,
    "priceHigh": 240,
    "openDate": "2026-12-08",
    "closeDate": "2026-12-10",
@@ -589,9 +797,13 @@
     {
      "t": "2026-12-10 23:31",
      "g": 21
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 24
     }
    ],
-   "updatedAt": "2026-12-10T23:31:05.121Z",
+   "updatedAt": "2026-12-11T19:22:52.649Z",
    "lotSize": 60,
    "issueSizeCr": 153.24,
    "subTotal": 83.03
@@ -645,7 +857,7 @@
    "name": "Milestone Gears",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 1,
+   "gmp": 0.5,
    "priceHigh": 222,
    "lotSize": 67,
    "issueSizeCr": 975,
@@ -677,9 +889,13 @@
     {
      "t": "2026-12-10 06:25",
      "g": 1
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 0.5
     }
    ],
-   "updatedAt": "2026-12-10T23:31:05.121Z",
+   "updatedAt": "2026-12-11T19:22:52.649Z",
    "subTotal": 1.06
   },
   {
@@ -706,11 +922,11 @@
    "closeDate": "2026-12-09",
    "allotmentDate": "2026-12-10",
    "listingDate": "2026-12-14",
-   "updatedAt": "2026-12-09T16:27:43.306Z",
+   "updatedAt": "2026-12-11T19:22:52.649Z",
    "priceHigh": 70,
    "lotSize": 2000,
    "issueSizeCr": 40.4,
-   "gmp": 3,
+   "gmp": 2,
    "gmpHistory": [
     {
      "t": "2026-12-03 02:02",
@@ -723,6 +939,10 @@
     {
      "t": "2026-12-07 13:08",
      "g": 3
+    },
+    {
+     "t": "2026-12-11 19:22",
+     "g": 2
     }
    ],
    "subTotal": 7.69
@@ -3637,19 +3857,17 @@
    "updatedAt": "2026-11-06T15:48:22.812Z"
   },
   {
-   "id": "ipo-svatantra-microfin",
+   "id": "ipo-hotel-polo-towers",
    "source": "investorgain",
    "src": {
     "name": "investorgain",
     "exchange": "investorgain",
-    "type": "investorgain",
-    "issueSizeCr": "investorgain"
+    "type": "investorgain"
    },
-   "name": "Svatantra Microfin",
+   "name": "Hotel Polo Towers",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "issueSizeCr": 3000,
-   "updatedAt": "2026-12-08T14:14:53.032Z"
+   "updatedAt": "2026-12-11T19:22:52.649Z"
   }
  ]
 }
