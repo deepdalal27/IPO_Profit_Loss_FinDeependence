@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-12T17:59:38.000Z",
- "checkedAt": "2026-12-12T17:59:38.000Z",
- "today": "2026-12-12",
+ "updatedAt": "2026-12-13T17:29:22.318Z",
+ "checkedAt": "2026-12-13T17:29:22.318Z",
+ "today": "2026-12-13",
  "notes": [
-  "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
+  "NSE: NSE unreachable: NSE 403 /ipo-current-issue; NSE 403 /all-upcoming-issues?category=ipo",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
@@ -126,7 +126,7 @@
    "name": "Carlsberg India",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 128,
+   "gmp": 120,
    "priceHigh": 0,
    "openDate": "2026-12-17",
    "closeDate": "2026-12-21",
@@ -136,9 +136,13 @@
     {
      "t": "2026-12-12 17:59",
      "g": 128
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 120
     }
    ],
-   "updatedAt": "2026-12-12T17:59:38.000Z"
+   "updatedAt": "2026-12-13T17:29:22.318Z"
   },
   {
    "id": "ipo-ujin-pharma",
@@ -181,8 +185,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 2116.21,
-   "updatedAt": "2026-12-12T17:59:38.000Z",
-   "gmp": 5,
+   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "gmp": 9,
    "priceHigh": 110,
    "lotSize": 136,
    "openDate": "2026-12-16",
@@ -197,6 +201,10 @@
     {
      "t": "2026-12-12 17:59",
      "g": 5
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 9
     }
    ]
   },
@@ -371,8 +379,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
-   "gmp": 60,
+   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "gmp": 65,
    "priceHigh": 127,
    "lotSize": 118,
    "issueSizeCr": 1329.57,
@@ -404,6 +412,10 @@
     {
      "t": "2026-12-12 17:59",
      "g": 60
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 65
     }
    ],
    "subTotal": 2.42
@@ -428,7 +440,7 @@
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.55,
+   "gmp": 0.5,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -472,9 +484,13 @@
     {
      "t": "2026-12-12 17:59",
      "g": 0.55
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 0.5
     }
    ],
-   "updatedAt": "2026-12-12T17:59:38.000Z",
+   "updatedAt": "2026-12-13T17:29:22.318Z",
    "subTotal": 0.44
   },
   {
@@ -504,8 +520,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-11T19:22:52.649Z",
-   "gmp": 20,
+   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "gmp": 30,
    "gmpHistory": [
     {
      "t": "2026-12-10 23:31",
@@ -514,6 +530,10 @@
     {
      "t": "2026-12-11 19:22",
      "g": 20
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 30
     }
    ],
    "subTotal": 0.3
@@ -542,8 +562,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
-   "gmp": 4.5,
+   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "gmp": 6,
    "priceHigh": 179,
    "lotSize": 83,
    "issueSizeCr": 1418.39,
@@ -575,6 +595,10 @@
     {
      "t": "2026-12-12 17:59",
      "g": 4.5
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 6
     }
    ],
    "subTotal": 0.39
@@ -604,8 +628,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
-   "gmp": 83,
+   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "gmp": 82,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -644,6 +668,10 @@
     {
      "t": "2026-12-12 17:59",
      "g": 83
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 82
     }
    ],
    "subTotal": 1.59
@@ -668,12 +696,12 @@
    "name": "InCred Holdings",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
+   "updatedAt": "2026-12-13T17:29:22.318Z",
    "openDate": "2026-12-09",
    "closeDate": "2026-12-11",
    "allotmentDate": "2026-12-14",
    "listingDate": "2026-12-16",
-   "gmp": 0.75,
+   "gmp": 0.5,
    "priceHigh": 130,
    "lotSize": 115,
    "issueSizeCr": 1494.05,
@@ -705,6 +733,10 @@
     {
      "t": "2026-12-12 17:59",
      "g": 0.75
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 0.5
     }
    ],
    "subTotal": 4.5
@@ -970,7 +1002,7 @@
    "name": "Milestone Gears",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 2,
+   "gmp": 8,
    "priceHigh": 222,
    "lotSize": 67,
    "issueSizeCr": 975,
@@ -1010,9 +1042,13 @@
     {
      "t": "2026-12-12 17:59",
      "g": 2
+    },
+    {
+     "t": "2026-12-13 17:29",
+     "g": 8
     }
    ],
-   "updatedAt": "2026-12-12T17:59:38.000Z",
+   "updatedAt": "2026-12-13T17:29:22.318Z",
    "subTotal": 1.06
   },
   {
