@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-13T17:29:22.318Z",
- "checkedAt": "2026-12-13T17:29:22.318Z",
- "today": "2026-12-13",
+ "updatedAt": "2026-12-14T18:59:07.328Z",
+ "checkedAt": "2026-12-14T18:59:07.328Z",
+ "today": "2026-12-15",
  "notes": [
-  "NSE: NSE unreachable: NSE 403 /ipo-current-issue; NSE 403 /all-upcoming-issues?category=ipo",
+  "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
@@ -18,7 +18,9 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain"
    },
    "name": "Anjali Labtech",
    "exchange": "Mainboard",
@@ -28,7 +30,15 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-11T19:22:52.649Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 210,
+   "priceHigh": 0,
+   "gmpHistory": [
+    {
+     "t": "2026-12-14 18:59",
+     "g": 210
+    }
+   ]
   },
   {
    "id": "ipo-ndr-invit-trust-invit",
@@ -49,9 +59,36 @@
    "issueSizeCr": 750,
    "openDate": "2026-12-18",
    "closeDate": "2026-12-22",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-31",
+   "updatedAt": "2026-12-14T18:59:07.328Z"
+  },
+  {
+   "id": "ipo-apar-advertisers",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Apar Advertisers",
+   "exchange": "BSE SME",
+   "type": "SME",
+   "priceHigh": 75,
+   "lotSize": 1600,
+   "issueSizeCr": 18.74,
+   "openDate": "2026-12-18",
+   "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-11T19:22:52.649Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z"
   },
   {
    "id": "ipo-appl-containers",
@@ -79,12 +116,16 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
-   "gmp": 18,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 24,
    "gmpHistory": [
     {
      "t": "2026-12-12 17:59",
      "g": 18
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 24
     }
    ]
   },
@@ -98,16 +139,22 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain"
    },
    "name": "Hotel Polo Towers",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-12T17:59:38.000Z",
+   "updatedAt": "2026-12-14T18:59:07.328Z",
    "openDate": "2026-12-17",
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
-   "listingDate": "2026-12-24"
+   "listingDate": "2026-12-24",
+   "priceHigh": 268,
+   "lotSize": 55,
+   "issueSizeCr": 418
   },
   {
    "id": "ipo-carlsberg",
@@ -121,13 +168,15 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain"
    },
    "name": "Carlsberg India",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 120,
-   "priceHigh": 0,
+   "gmp": 97,
+   "priceHigh": 425,
    "openDate": "2026-12-17",
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
@@ -140,9 +189,15 @@
     {
      "t": "2026-12-13 17:29",
      "g": 120
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 97
     }
    ],
-   "updatedAt": "2026-12-13T17:29:22.318Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "lotSize": 35,
+   "issueSizeCr": 3672.8
   },
   {
    "id": "ipo-ujin-pharma",
@@ -154,7 +209,11 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain"
    },
    "name": "Ujin Pharma",
    "exchange": "Mainboard",
@@ -163,7 +222,44 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-12T17:59:38.000Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 5,
+   "priceHigh": 153,
+   "lotSize": 90,
+   "issueSizeCr": 293.02,
+   "gmpHistory": [
+    {
+     "t": "2026-12-14 18:59",
+     "g": 5
+    }
+   ]
+  },
+  {
+   "id": "ipo-harit-industries",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Harit Industries",
+   "exchange": "NSE SME",
+   "type": "SME",
+   "priceHigh": 120,
+   "lotSize": 1200,
+   "issueSizeCr": 70,
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "updatedAt": "2026-12-14T18:59:07.328Z"
   },
   {
    "id": "ipo-svatantra-microfin",
@@ -185,8 +281,8 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 2116.21,
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "gmp": 9,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 5,
    "priceHigh": 110,
    "lotSize": 136,
    "openDate": "2026-12-16",
@@ -205,6 +301,10 @@
     {
      "t": "2026-12-13 17:29",
      "g": 9
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 5
     }
    ]
   },
@@ -227,7 +327,7 @@
    "name": "Sillverton Industries",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 7,
+   "gmp": 9,
    "priceHigh": 72,
    "lotSize": 208,
    "issueSizeCr": 425,
@@ -243,9 +343,13 @@
     {
      "t": "2026-12-12 17:59",
      "g": 7
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 9
     }
    ],
-   "updatedAt": "2026-12-12T17:59:38.000Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z"
   },
   {
    "id": "ipo-alps-digital-devices",
@@ -314,7 +418,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "gmp": "investorgain"
    },
    "name": "Dasra Healthcare",
    "exchange": "NSE SME",
@@ -326,7 +431,14 @@
    "closeDate": "2026-12-17",
    "allotmentDate": "2026-12-18",
    "listingDate": "2026-12-22",
-   "updatedAt": "2026-12-10T06:25:58.662Z"
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 20,
+   "gmpHistory": [
+    {
+     "t": "2026-12-14 18:59",
+     "g": 20
+    }
+   ]
   },
   {
    "id": "ipo-paptech-corp",
@@ -379,11 +491,11 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "gmp": 65,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 52,
    "priceHigh": 127,
    "lotSize": 118,
-   "issueSizeCr": 1329.57,
+   "issueSizeCr": 1329.26,
    "gmpHistory": [
     {
      "t": "2026-12-08 14:14",
@@ -416,9 +528,13 @@
     {
      "t": "2026-12-13 17:29",
      "g": 65
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 52
     }
    ],
-   "subTotal": 2.42
+   "subTotal": 15.74
   },
   {
    "id": "ipo-oyo",
@@ -440,7 +556,7 @@
    "name": "OYO",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 0.5,
+   "gmp": 0.25,
    "priceHigh": 13,
    "lotSize": 1153,
    "issueSizeCr": 3350,
@@ -488,10 +604,14 @@
     {
      "t": "2026-12-13 17:29",
      "g": 0.5
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 0.25
     }
    ],
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "subTotal": 0.44
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "subTotal": 0.87
   },
   {
    "id": "ipo-govindah-nutrition",
@@ -520,8 +640,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "gmp": 30,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 34,
    "gmpHistory": [
     {
      "t": "2026-12-10 23:31",
@@ -534,9 +654,13 @@
     {
      "t": "2026-12-13 17:29",
      "g": 30
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 34
     }
    ],
-   "subTotal": 0.3
+   "subTotal": 0.66
   },
   {
    "id": "ipo-social-worth-technologies",
@@ -562,8 +686,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "gmp": 6,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 2.25,
    "priceHigh": 179,
    "lotSize": 83,
    "issueSizeCr": 1418.39,
@@ -599,9 +723,13 @@
     {
      "t": "2026-12-13 17:29",
      "g": 6
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 2.25
     }
    ],
-   "subTotal": 0.39
+   "subTotal": 2.85
   },
   {
    "id": "ipo-lalbaba-engineering",
@@ -628,8 +756,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-13T17:29:22.318Z",
-   "gmp": 82,
+   "updatedAt": "2026-12-14T18:59:07.328Z",
+   "gmp": 97,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -672,9 +800,13 @@
     {
      "t": "2026-12-13 17:29",
      "g": 82
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 97
     }
    ],
-   "subTotal": 1.59
+   "subTotal": 66.16
   },
   {
    "id": "ipo-incred-holdings",
@@ -896,7 +1028,7 @@
    "name": "Mehta Hitech",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 25,
+   "gmp": 26,
    "priceHigh": 240,
    "openDate": "2026-12-08",
    "closeDate": "2026-12-10",
@@ -946,9 +1078,13 @@
     {
      "t": "2026-12-12 17:59",
      "g": 25
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 26
     }
    ],
-   "updatedAt": "2026-12-12T17:59:38.000Z",
+   "updatedAt": "2026-12-14T18:59:07.328Z",
    "lotSize": 60,
    "issueSizeCr": 153.24,
    "subTotal": 83.03
@@ -1002,7 +1138,7 @@
    "name": "Milestone Gears",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "gmp": 8,
+   "gmp": 6,
    "priceHigh": 222,
    "lotSize": 67,
    "issueSizeCr": 975,
@@ -1046,9 +1182,13 @@
     {
      "t": "2026-12-13 17:29",
      "g": 8
+    },
+    {
+     "t": "2026-12-14 18:59",
+     "g": 6
     }
    ],
-   "updatedAt": "2026-12-13T17:29:22.318Z",
+   "updatedAt": "2026-12-14T18:59:07.328Z",
    "subTotal": 1.06
   },
   {
