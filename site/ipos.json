@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-16T14:13:43.611Z",
- "checkedAt": "2026-12-16T14:13:43.611Z",
- "today": "2026-12-16",
+ "updatedAt": "2026-12-16T22:20:43.708Z",
+ "checkedAt": "2026-12-16T22:20:43.708Z",
+ "today": "2026-12-17",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -50,6 +50,39 @@
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
    "updatedAt": "2026-12-16T14:13:43.611Z"
+  },
+  {
+   "id": "ipo-sagar-defence-engineering",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Sagar Defence Engineering",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "gmp": 27,
+   "priceHigh": 0,
+   "issueSizeCr": 3409.5,
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-30",
+   "gmpHistory": [
+    {
+     "t": "2026-12-16 22:20",
+     "g": 27
+    }
+   ],
+   "updatedAt": "2026-12-16T22:20:43.708Z"
   },
   {
    "id": "ipo-neptune-holidays",
@@ -655,8 +688,8 @@
    "closeDate": "2026-12-15",
    "allotmentDate": "2026-12-16",
    "listingDate": "2026-12-18",
-   "updatedAt": "2026-12-16T14:13:43.611Z",
-   "gmp": 48,
+   "updatedAt": "2026-12-16T22:20:43.708Z",
+   "gmp": 49,
    "priceHigh": 127,
    "lotSize": 118,
    "issueSizeCr": 1329.36,
@@ -704,6 +737,10 @@
     {
      "t": "2026-12-16 14:13",
      "g": 48
+    },
+    {
+     "t": "2026-12-16 22:20",
+     "g": 49
     }
    ],
    "subTotal": 132.64
@@ -866,8 +903,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-16T14:13:43.611Z",
-   "gmp": 1.6,
+   "updatedAt": "2026-12-16T22:20:43.708Z",
+   "gmp": 3,
    "priceHigh": 179,
    "lotSize": 83,
    "issueSizeCr": 1418.39,
@@ -915,6 +952,10 @@
     {
      "t": "2026-12-16 14:13",
      "g": 1.6
+    },
+    {
+     "t": "2026-12-16 22:20",
+     "g": 3
     }
    ],
    "subTotal": 2.85
@@ -944,8 +985,8 @@
    "closeDate": "2026-12-14",
    "allotmentDate": "2026-12-15",
    "listingDate": "2026-12-17",
-   "updatedAt": "2026-12-16T14:13:43.611Z",
-   "gmp": 107,
+   "updatedAt": "2026-12-16T22:20:43.708Z",
+   "gmp": 114,
    "priceHigh": 422,
    "lotSize": 35,
    "gmpHistory": [
@@ -996,6 +1037,10 @@
     {
      "t": "2026-12-16 14:13",
      "g": 107
+    },
+    {
+     "t": "2026-12-16 22:20",
+     "g": 114
     }
    ],
    "subTotal": 66.16
