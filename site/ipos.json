@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T09:40:20.086Z",
- "checkedAt": "2026-12-17T09:40:20.086Z",
+ "updatedAt": "2026-12-17T16:04:28.285Z",
+ "checkedAt": "2026-12-17T16:04:28.285Z",
  "today": "2026-12-17",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
@@ -301,7 +301,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "gmp": 26,
    "gmpHistory": [
     {
@@ -317,7 +317,7 @@
      "g": 26
     }
    ],
-   "subTotal": 1.15
+   "subTotal": 3.26
   },
   {
    "id": "ipo-hotel-polo-towers",
@@ -396,10 +396,10 @@
      "g": 90
     }
    ],
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "lotSize": 35,
    "issueSizeCr": 3672.8,
-   "subTotal": 0.43
+   "subTotal": 0.8
   },
   {
    "id": "ipo-ujin-pharma",
@@ -425,7 +425,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "gmp": 5,
    "priceHigh": 153,
    "lotSize": 90,
@@ -436,7 +436,7 @@
      "g": 5
     }
    ],
-   "subTotal": 0.26
+   "subTotal": 0.43
   },
   {
    "id": "ipo-harit-industries",
@@ -464,8 +464,8 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
-   "subTotal": 0.68
+   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "subTotal": 1.32
   },
   {
    "id": "ipo-svatantra-microfin",
@@ -488,7 +488,7 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 2115,
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "gmp": 1,
    "priceHigh": 110,
    "lotSize": 136,
@@ -522,7 +522,7 @@
      "g": 1
     }
    ],
-   "subTotal": 0.46
+   "subTotal": 0.5
   },
   {
    "id": "ipo-sillverton-industries",
@@ -574,8 +574,8 @@
      "g": 6
     }
    ],
-   "updatedAt": "2026-12-17T09:40:20.086Z",
-   "subTotal": 1.68
+   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "subTotal": 2.27
   },
   {
    "id": "ipo-alps-digital-devices",
@@ -603,8 +603,8 @@
    "closeDate": "2026-12-17",
    "allotmentDate": "2026-12-18",
    "listingDate": "2026-12-22",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
-   "subTotal": 2.73
+   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "subTotal": 21.92
   },
   {
    "id": "ipo-meta-tech-ventures",
@@ -633,9 +633,9 @@
    "closeDate": "2026-12-17",
    "allotmentDate": "2026-12-18",
    "listingDate": "2026-12-22",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "gmp": 8,
-   "subTotal": 28.53,
+   "subTotal": 64.52,
    "gmpHistory": [
     {
      "t": "2026-12-15 22:56",
@@ -670,7 +670,7 @@
    "closeDate": "2026-12-17",
    "allotmentDate": "2026-12-18",
    "listingDate": "2026-12-22",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-17T16:04:28.285Z",
    "gmp": 25,
    "gmpHistory": [
     {
@@ -682,7 +682,7 @@
      "g": 25
     }
    ],
-   "subTotal": 1.42
+   "subTotal": 2.12
   },
   {
    "id": "ipo-paptech-corp",
@@ -710,8 +710,8 @@
    "closeDate": "2026-12-17",
    "allotmentDate": "2026-12-18",
    "listingDate": "2026-12-22",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
-   "subTotal": 1.08
+   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "subTotal": 1.14
   },
   {
    "id": "ipo-atomberg-technologies",
