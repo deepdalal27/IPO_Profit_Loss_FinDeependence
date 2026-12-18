@@ -1,12 +1,43 @@
 {
- "updatedAt": "2026-12-17T16:04:28.285Z",
- "checkedAt": "2026-12-17T20:31:12.451Z",
+ "updatedAt": "2026-12-18T09:27:34.126Z",
+ "checkedAt": "2026-12-18T09:27:34.126Z",
  "today": "2026-12-18",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
  ],
  "ipos": [
+  {
+   "id": "ipo-transline-technologies",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "gmp": "investorgain",
+    "priceHigh": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Transline Technologies",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "gmp": 7,
+   "priceHigh": 0,
+   "gmpHistory": [
+    {
+     "t": "2026-12-16 14:13",
+     "g": 7
+    }
+   ],
+   "updatedAt": "2026-12-18T09:27:34.126Z",
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04"
+  },
   {
    "id": "ipo-supreet-chemicals",
    "source": "investorgain",
@@ -191,7 +222,8 @@
     "listingDate": "investorgain",
     "gmp": "investorgain",
     "priceHigh": "investorgain",
-    "lotSize": "investorgain"
+    "lotSize": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Anjali Labtech",
    "exchange": "Mainboard",
@@ -201,7 +233,7 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-16T14:13:43.611Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "gmp": 303,
    "priceHigh": 539,
    "gmpHistory": [
@@ -218,7 +250,8 @@
      "g": 303
     }
    ],
-   "lotSize": 27
+   "lotSize": 27,
+   "subTotal": 2.08
   },
   {
    "id": "ipo-ndr-invit-trust-invit",
@@ -233,7 +266,8 @@
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
     "priceHigh": "investorgain",
-    "lotSize": "investorgain"
+    "lotSize": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "NDR InvIT Trust InvIT",
    "exchange": "Mainboard",
@@ -243,9 +277,10 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-31",
-   "updatedAt": "2026-12-15T22:56:02.688Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "priceHigh": 145,
-   "lotSize": 103
+   "lotSize": 103,
+   "subTotal": 0.01
   },
   {
    "id": "ipo-apar-advertisers",
@@ -260,7 +295,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Apar Advertisers",
    "exchange": "BSE SME",
@@ -272,7 +308,8 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-16T14:13:43.611Z"
+   "updatedAt": "2026-12-18T09:27:34.126Z",
+   "subTotal": 1.18
   },
   {
    "id": "ipo-appl-containers",
@@ -301,7 +338,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "gmp": 26,
    "gmpHistory": [
     {
@@ -317,7 +354,7 @@
      "g": 26
     }
    ],
-   "subTotal": 3.26
+   "subTotal": 3.59
   },
   {
    "id": "ipo-hotel-polo-towers",
@@ -338,7 +375,7 @@
    "name": "Hotel Polo Towers",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "openDate": "2026-12-17",
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
@@ -346,7 +383,7 @@
    "priceHigh": 268,
    "lotSize": 55,
    "issueSizeCr": 418,
-   "subTotal": 0.05
+   "subTotal": 0.09
   },
   {
    "id": "ipo-carlsberg",
@@ -396,10 +433,10 @@
      "g": 90
     }
    ],
-   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "lotSize": 35,
    "issueSizeCr": 3672.8,
-   "subTotal": 0.8
+   "subTotal": 1.79
   },
   {
    "id": "ipo-ujin-pharma",
@@ -425,7 +462,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "gmp": 5,
    "priceHigh": 153,
    "lotSize": 90,
@@ -436,7 +473,7 @@
      "g": 5
     }
    ],
-   "subTotal": 0.43
+   "subTotal": 1.31
   },
   {
    "id": "ipo-harit-industries",
@@ -464,8 +501,8 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-17T16:04:28.285Z",
-   "subTotal": 1.32
+   "updatedAt": "2026-12-18T09:27:34.126Z",
+   "subTotal": 1.39
   },
   {
    "id": "ipo-svatantra-microfin",
@@ -488,7 +525,7 @@
    "exchange": "Mainboard",
    "type": "Mainboard",
    "issueSizeCr": 2115,
-   "updatedAt": "2026-12-17T16:04:28.285Z",
+   "updatedAt": "2026-12-18T09:27:34.126Z",
    "gmp": 1,
    "priceHigh": 110,
    "lotSize": 136,
@@ -522,7 +559,7 @@
      "g": 1
     }
    ],
-   "subTotal": 0.5
+   "subTotal": 1.18
   },
   {
    "id": "ipo-sillverton-industries",
@@ -574,8 +611,8 @@
      "g": 6
     }
    ],
-   "updatedAt": "2026-12-17T16:04:28.285Z",
-   "subTotal": 2.27
+   "updatedAt": "2026-12-18T09:27:34.126Z",
+   "subTotal": 4.52
   },
   {
    "id": "ipo-alps-digital-devices",
@@ -4442,29 +4479,6 @@
     }
    ],
    "updatedAt": "2026-11-06T15:48:22.812Z"
-  },
-  {
-   "id": "ipo-transline-technologies",
-   "source": "investorgain",
-   "src": {
-    "name": "investorgain",
-    "exchange": "investorgain",
-    "type": "investorgain",
-    "gmp": "investorgain",
-    "priceHigh": "investorgain"
-   },
-   "name": "Transline Technologies",
-   "exchange": "Mainboard",
-   "type": "Mainboard",
-   "gmp": 7,
-   "priceHigh": 0,
-   "gmpHistory": [
-    {
-     "t": "2026-12-16 14:13",
-     "g": 7
-    }
-   ],
-   "updatedAt": "2026-12-16T14:13:43.611Z"
   }
  ]
 }
