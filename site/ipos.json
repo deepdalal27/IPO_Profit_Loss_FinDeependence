@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-21T10:24:56.459Z",
- "checkedAt": "2026-12-21T10:24:56.459Z",
- "today": "2026-12-21",
+ "updatedAt": "2026-12-21T19:56:30.207Z",
+ "checkedAt": "2026-12-21T19:56:30.207Z",
+ "today": "2026-12-22",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -211,8 +211,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
-   "subTotal": 0.01
+   "updatedAt": "2026-12-21T19:56:30.207Z",
+   "subTotal": 0.02
   },
   {
    "id": "ipo-ecofuel-systems",
@@ -240,8 +240,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
-   "subTotal": 0.38
+   "updatedAt": "2026-12-21T19:56:30.207Z",
+   "subTotal": 0.44
   },
   {
    "id": "ipo-anjali-labtech",
@@ -268,7 +268,7 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
+   "updatedAt": "2026-12-21T19:56:30.207Z",
    "gmp": 303,
    "priceHigh": 539,
    "gmpHistory": [
@@ -286,7 +286,7 @@
     }
    ],
    "lotSize": 27,
-   "subTotal": 13.86
+   "subTotal": 15.92
   },
   {
    "id": "ipo-ndr-invit-trust-invit",
@@ -343,8 +343,8 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
-   "subTotal": 2.65
+   "updatedAt": "2026-12-21T19:56:30.207Z",
+   "subTotal": 3.12
   },
   {
    "id": "ipo-appl-containers",
@@ -373,7 +373,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
+   "updatedAt": "2026-12-21T19:56:30.207Z",
    "gmp": 26,
    "gmpHistory": [
     {
@@ -389,7 +389,7 @@
      "g": 26
     }
    ],
-   "subTotal": 7.22
+   "subTotal": 8.55
   },
   {
    "id": "ipo-hotel-polo-towers",
@@ -410,7 +410,7 @@
    "name": "Hotel Polo Towers",
    "exchange": "Mainboard",
    "type": "Mainboard",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
+   "updatedAt": "2026-12-21T19:56:30.207Z",
    "openDate": "2026-12-17",
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
@@ -418,7 +418,7 @@
    "priceHigh": 268,
    "lotSize": 55,
    "issueSizeCr": 418,
-   "subTotal": 0.83
+   "subTotal": 1.12
   },
   {
    "id": "ipo-carlsberg",
@@ -468,10 +468,10 @@
      "g": 90
     }
    ],
-   "updatedAt": "2026-12-21T10:24:56.459Z",
+   "updatedAt": "2026-12-21T19:56:30.207Z",
    "lotSize": 35,
    "issueSizeCr": 3672.8,
-   "subTotal": 27.9
+   "subTotal": 64.75
   },
   {
    "id": "ipo-ujin-pharma",
@@ -497,7 +497,7 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
+   "updatedAt": "2026-12-21T19:56:30.207Z",
    "gmp": 5,
    "priceHigh": 153,
    "lotSize": 90,
@@ -508,7 +508,7 @@
      "g": 5
     }
    ],
-   "subTotal": 6.22
+   "subTotal": 9.69
   },
   {
    "id": "ipo-harit-industries",
@@ -536,8 +536,8 @@
    "closeDate": "2026-12-21",
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
-   "updatedAt": "2026-12-21T10:24:56.459Z",
-   "subTotal": 3.67
+   "updatedAt": "2026-12-21T19:56:30.207Z",
+   "subTotal": 4.39
   },
   {
    "id": "ipo-svatantra-microfin",
