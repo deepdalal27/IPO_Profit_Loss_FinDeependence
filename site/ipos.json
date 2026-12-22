@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T19:56:30.207Z",
- "checkedAt": "2026-12-21T19:56:30.207Z",
+ "updatedAt": "2026-12-22T10:03:05.033Z",
+ "checkedAt": "2026-12-22T10:03:05.033Z",
  "today": "2026-12-22",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
@@ -70,6 +70,60 @@
    "updatedAt": "2026-12-21T10:24:56.459Z"
   },
   {
+   "id": "ipo-oswal-cables",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Oswal Cables",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "priceHigh": 106,
+   "lotSize": 141,
+   "issueSizeCr": 435,
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "updatedAt": "2026-12-22T10:03:05.033Z"
+  },
+  {
+   "id": "ipo-shriram-food-industry",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Shriram Food Industry",
+   "exchange": "Mainboard",
+   "type": "Mainboard",
+   "priceHigh": 57,
+   "lotSize": 260,
+   "issueSizeCr": 150.43,
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "updatedAt": "2026-12-22T10:03:05.033Z"
+  },
+  {
    "id": "ipo-supreet-chemicals",
    "source": "investorgain",
    "src": {
@@ -82,7 +136,8 @@
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
     "priceHigh": "investorgain",
-    "lotSize": "investorgain"
+    "lotSize": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Supreet Chemicals",
    "exchange": "Mainboard",
@@ -92,9 +147,10 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-22T10:03:05.033Z",
    "priceHigh": 142,
-   "lotSize": 105
+   "lotSize": 105,
+   "subTotal": 0.68
   },
   {
    "id": "ipo-krishna-buildspace",
@@ -109,7 +165,8 @@
     "listingDate": "investorgain",
     "priceHigh": "investorgain",
     "lotSize": "investorgain",
-    "issueSizeCr": "investorgain"
+    "issueSizeCr": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Krishna Buildspace",
    "exchange": "Mainboard",
@@ -118,10 +175,11 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-17T09:40:20.086Z",
+   "updatedAt": "2026-12-22T10:03:05.033Z",
    "priceHigh": 136,
    "lotSize": 110,
-   "issueSizeCr": 134.64
+   "issueSizeCr": 134.64,
+   "subTotal": 0.27
   },
   {
    "id": "ipo-sagar-defence-engineering",
@@ -137,7 +195,8 @@
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
     "listingDate": "investorgain",
-    "lotSize": "investorgain"
+    "lotSize": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Sagar Defence Engineering",
    "exchange": "Mainboard",
@@ -155,8 +214,9 @@
      "g": 27
     }
    ],
-   "updatedAt": "2026-12-17T09:40:20.086Z",
-   "lotSize": 153
+   "updatedAt": "2026-12-22T10:03:05.033Z",
+   "lotSize": 153,
+   "subTotal": 0.08
   },
   {
    "id": "ipo-maharaja-polyfab",
@@ -171,7 +231,8 @@
     "openDate": "investorgain",
     "closeDate": "investorgain",
     "allotmentDate": "investorgain",
-    "listingDate": "investorgain"
+    "listingDate": "investorgain",
+    "subTotal": "investorgain"
    },
    "name": "Maharaja Polyfab",
    "exchange": "BSE SME",
@@ -183,7 +244,8 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-17T09:40:20.086Z"
+   "updatedAt": "2026-12-22T10:03:05.033Z",
+   "subTotal": 0.32
   },
   {
    "id": "ipo-neptune-holidays",
@@ -211,8 +273,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-21T19:56:30.207Z",
-   "subTotal": 0.02
+   "updatedAt": "2026-12-22T10:03:05.033Z",
+   "subTotal": 0.04
   },
   {
    "id": "ipo-ecofuel-systems",
@@ -240,8 +302,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-21T19:56:30.207Z",
-   "subTotal": 0.44
+   "updatedAt": "2026-12-22T10:03:05.033Z",
+   "subTotal": 0.8
   },
   {
    "id": "ipo-anjali-labtech",
@@ -268,7 +330,7 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-21T19:56:30.207Z",
+   "updatedAt": "2026-12-22T10:03:05.033Z",
    "gmp": 303,
    "priceHigh": 539,
    "gmpHistory": [
@@ -286,7 +348,7 @@
     }
    ],
    "lotSize": 27,
-   "subTotal": 15.92
+   "subTotal": 59.66
   },
   {
    "id": "ipo-ndr-invit-trust-invit",
@@ -343,8 +405,8 @@
    "closeDate": "2026-12-22",
    "allotmentDate": "2026-12-23",
    "listingDate": "2026-12-28",
-   "updatedAt": "2026-12-21T19:56:30.207Z",
-   "subTotal": 3.12
+   "updatedAt": "2026-12-22T10:03:05.033Z",
+   "subTotal": 6.18
   },
   {
    "id": "ipo-appl-containers",
