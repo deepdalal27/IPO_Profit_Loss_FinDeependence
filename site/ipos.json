@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T09:51:12.205Z",
- "checkedAt": "2026-12-23T09:51:12.205Z",
+ "updatedAt": "2026-12-23T17:12:57.165Z",
+ "checkedAt": "2026-12-23T17:12:57.165Z",
  "today": "2026-12-23",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
@@ -174,10 +174,10 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "updatedAt": "2026-12-23T17:12:57.165Z",
    "priceHigh": 142,
    "lotSize": 105,
-   "subTotal": 1.91
+   "subTotal": 2.59
   },
   {
    "id": "ipo-krishna-buildspace",
@@ -202,11 +202,11 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "updatedAt": "2026-12-23T17:12:57.165Z",
    "priceHigh": 136,
    "lotSize": 110,
    "issueSizeCr": 134.64,
-   "subTotal": 0.88
+   "subTotal": 1.01
   },
   {
    "id": "ipo-sagar-defence-engineering",
@@ -241,9 +241,9 @@
      "g": 27
     }
    ],
-   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "updatedAt": "2026-12-23T17:12:57.165Z",
    "lotSize": 153,
-   "subTotal": 0.23
+   "subTotal": 0.27
   },
   {
    "id": "ipo-maharaja-polyfab",
@@ -271,8 +271,8 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-23T09:51:12.205Z",
-   "subTotal": 0.75
+   "updatedAt": "2026-12-23T17:12:57.165Z",
+   "subTotal": 0.99
   },
   {
    "id": "ipo-neptune-holidays",
@@ -300,8 +300,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-23T09:51:12.205Z",
-   "subTotal": 0.83
+   "updatedAt": "2026-12-23T17:12:57.165Z",
+   "subTotal": 1.12
   },
   {
    "id": "ipo-ecofuel-systems",
@@ -329,8 +329,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-23T09:51:12.205Z",
-   "subTotal": 2.74
+   "updatedAt": "2026-12-23T17:12:57.165Z",
+   "subTotal": 3.89
   },
   {
    "id": "ipo-anjali-labtech",
