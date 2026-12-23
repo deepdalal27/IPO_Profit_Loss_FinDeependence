@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T17:30:57.592Z",
- "checkedAt": "2026-12-22T17:30:57.592Z",
- "today": "2026-12-22",
+ "updatedAt": "2026-12-23T09:51:12.205Z",
+ "checkedAt": "2026-12-23T09:51:12.205Z",
+ "today": "2026-12-23",
  "notes": [
   "NSE: NSE unreachable: The operation was aborted due to timeout; The operation was aborted due to timeout",
   "ipopremium list: bot check shown, skipped"
@@ -124,6 +124,33 @@
    "updatedAt": "2026-12-22T10:03:05.033Z"
   },
   {
+   "id": "ipo-utazzo-services",
+   "source": "investorgain",
+   "src": {
+    "name": "investorgain",
+    "exchange": "investorgain",
+    "type": "investorgain",
+    "priceHigh": "investorgain",
+    "lotSize": "investorgain",
+    "issueSizeCr": "investorgain",
+    "openDate": "investorgain",
+    "closeDate": "investorgain",
+    "allotmentDate": "investorgain",
+    "listingDate": "investorgain"
+   },
+   "name": "Utazzo Services",
+   "exchange": "BSE SME",
+   "type": "SME",
+   "priceHigh": 63,
+   "lotSize": 2000,
+   "issueSizeCr": 17.49,
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "updatedAt": "2026-12-23T09:51:12.205Z"
+  },
+  {
    "id": "ipo-supreet-chemicals",
    "source": "investorgain",
    "src": {
@@ -147,10 +174,10 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-22T17:30:57.592Z",
+   "updatedAt": "2026-12-23T09:51:12.205Z",
    "priceHigh": 142,
    "lotSize": 105,
-   "subTotal": 0.8
+   "subTotal": 1.91
   },
   {
    "id": "ipo-krishna-buildspace",
@@ -175,11 +202,11 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-22T17:30:57.592Z",
+   "updatedAt": "2026-12-23T09:51:12.205Z",
    "priceHigh": 136,
    "lotSize": 110,
    "issueSizeCr": 134.64,
-   "subTotal": 0.53
+   "subTotal": 0.88
   },
   {
    "id": "ipo-sagar-defence-engineering",
@@ -214,9 +241,9 @@
      "g": 27
     }
    ],
-   "updatedAt": "2026-12-22T17:30:57.592Z",
+   "updatedAt": "2026-12-23T09:51:12.205Z",
    "lotSize": 153,
-   "subTotal": 0.11
+   "subTotal": 0.23
   },
   {
    "id": "ipo-maharaja-polyfab",
@@ -244,8 +271,8 @@
    "closeDate": "2026-12-24",
    "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
-   "updatedAt": "2026-12-22T17:30:57.592Z",
-   "subTotal": 0.36
+   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "subTotal": 0.75
   },
   {
    "id": "ipo-neptune-holidays",
@@ -273,8 +300,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-22T17:30:57.592Z",
-   "subTotal": 0.09
+   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "subTotal": 0.83
   },
   {
    "id": "ipo-ecofuel-systems",
@@ -302,8 +329,8 @@
    "closeDate": "2026-12-23",
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "updatedAt": "2026-12-22T17:30:57.592Z",
-   "subTotal": 0.99
+   "updatedAt": "2026-12-23T09:51:12.205Z",
+   "subTotal": 2.74
   },
   {
    "id": "ipo-anjali-labtech",
